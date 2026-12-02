@@ -4,10 +4,10 @@
 # # EMployee data analysis 
 # ## Chennai records
 
-# In[ ]:
+# In[2]:
 
 
 import pandas as pd
-df = pd.read_csv("..data/employee.csv")
+df = pd.read_csv("../data/employee.csv")
 print(df.head())
 
